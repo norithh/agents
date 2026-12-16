@@ -1,0 +1,15 @@
+[submodule "upstream/caveman"]
+	path = upstream/caveman
+	url = https://github.com/JuliusBrussee/caveman
+[submodule "upstream/ponytail"]
+	path = upstream/ponytail
+	url = https://github.com/DietrichGebert/ponytail
+[submodule "upstream/agent-skills"]
+	path = upstream/agent-skills
+	url = https://github.com/vercel-labs/agent-skills
+[submodule "upstream/anthropic-skills"]
+	path = upstream/anthropic-skills
+	url = https://github.com/anthropics/skills
+[submodule "upstream/claude-skills"]
+	path = upstream/claude-skills
+	url = https://github.com/rknall/claude-skills
