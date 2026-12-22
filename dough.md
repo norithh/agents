@@ -4,7 +4,7 @@ Dough-container specifics. Read this when working inside the Dough container.
 
 ## Tokens in the container
 - Read line ranges (`rd FILE 40 80`), not files. Edit with small replacements, never rewrite whole files.
-- Long jobs (over 60s): `job CMD`, never pipe its output through `tail`. Give the user the link it prints, then ask Done or Not done with the question buttons. No polling. Long output is saved in `/tmp/out/`; search it instead of re-running.
+- Long jobs (over 60s): `job CMD` with the plain command only: no `tee`, `>` redirect, pipes or extra flags. Give the user the link it prints, then ask Done or Not done with the question buttons. No polling.
 
 ## Tools (in the container, run via `sh`)
 `rd FILE [s] [e]` read lines · `edit FILE` replace one exact match (stdin: old, `=====`, new) · `wr FILE` write stdin · `put FILE` same as wr · `get PATH` print text, or a download link for binaries and folders · `gl 'GLOB'` find files · `rg` search · `handoff` resume notes (run first; `handoff add "doing: X"` before a step and `"done: X"` after, so a cut-off shows as interrupted). Success prints `.`. `tools` lists them.
