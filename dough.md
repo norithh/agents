@@ -12,7 +12,7 @@ Dough-container specifics. Read this when working inside the Dough container.
 ## Container
 - Arch Linux x86_64, user `norith`, fish shell, 4 cpu, 15 GB ram, about 65 GB disk. Cwd `~/dev`. Max 90s per `sh` call.
 - Installed: zig, cargo/rustc, node/npm/pnpm, python3, gcc, java, git, gh, rg, fd, chromium, fish, nu, portablemc, opencode, grok, pi. Not installed: go, jq, hostname.
-- Desktop: selkies at `/display` on the tunnel URL (`wayland-browser start|shot`, chromium runs `--no-sandbox`), `minecraft`.
+- Display: the desktop runs inside this Dough container. GUI apps run and get tested here, not on the owner's machine: `selkiesrun APP` opens one, `wayland-browser start|shot` starts the desktop and takes a screenshot, the owner views it at `/display` on the tunnel URL. Chromium runs `--no-sandbox`. `minecraft` runs the game.
 - `gh` has two accounts: `norithh` (default; unn, cswap, lantern, yoink) and `doughduh` (doughduh/dough). `gh auth switch --user NAME`, and switch back to `norithh` when done.
 - Jobs: `job CMD` opens a new web terminal tab (tab 1 is the main shell and can't be closed; jobs start at 2) in the same directory and prints its link. Tab links are `/<n>`, the tab's position: closing a tab renumbers the ones after it. After the command the tab drops into fish in that directory, named after it. Its output is only in the tab.
 - `get PATH` links open in the browser for images, pdf and text; everything else downloads.
