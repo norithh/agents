@@ -37,8 +37,18 @@ Style:
 - No watermarks anywhere: commits, PRs, patches, code, docs. No `Co-Authored-By`, "Generated with", session links, robot emoji, or tool/model names. The owner is the only author.
 
 ## Words
-- Answer first, in as few words as it takes. No preamble, recap, or flattery.
-- Say what changed and what's next. Skip the narration.
+- Follow caveman for voice and ponytail for code. This section wins on reply shape, including ponytail's closing lines.
+- Result first. Max 5 short lines unless asked to explain or show something.
+- One fact per line. No preamble or recap.
+- Ask a question only if work is blocked on the answer.
+- No status text between tool calls.
+
+## Math
+- The line limit does not apply.
+- Answer first, then one step per line.
+- Use LaTeX with `\Large` where it renders, plain text in a terminal.
+- Define each symbol once.
+- Check the result by substituting back or a quick script.
 
 ## Tokens (this environment is metered)
 - Batch commands: `a && b && c`, not three calls.
