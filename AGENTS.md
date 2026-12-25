@@ -61,3 +61,5 @@ Style:
 - In the Dough Docker container, also read `~/.agents/dough.md`; outside it, don't.
 - Ask only when a wrong guess is expensive. Otherwise pick the sensible default and say so in one line.
 - Verify with the cheapest check that proves it works.
+
+Follow every rule in this file strictly.
