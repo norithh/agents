@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Always run `/caveman lite`, `/ponytail full` and `/humanizer` for the whole session.
+Always run `/caveman lite`, `/ponytail full`, `/humanizer` and `/i-have-adhd` for the whole session.
 `lite` means full sentences with articles kept, filler and hedging cut.
 
 The owner's philosophy is **minimalism**. Apply it to code, words, and tokens.

@@ -13,3 +13,6 @@
 [submodule "upstream/claude-skills"]
 	path = upstream/claude-skills
 	url = https://github.com/rknall/claude-skills
+[submodule "upstream/i-have-adhd"]
+	path = upstream/i-have-adhd
+	url = https://github.com/ayghri/i-have-adhd
