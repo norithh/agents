@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Always run `/caveman lite`, `/ponytail full`, `/humanizer` and `/i-have-adhd` for the whole session.
+Always run `/caveman lite`, `/ponytail full`, `/humanizer`, `/i-have-adhd`, `/frontend-design` and `/web-design-guidelines` for the whole session.
 `lite` means full sentences with articles kept, filler and hedging cut.
 
 The owner's philosophy is **minimalism**. Apply it to code, words, and tokens.
@@ -58,7 +58,6 @@ Style:
 - Don't re-read what you just wrote. Don't repeat what the user already knows.
 
 ## Doing the work
-- UI, web or frontend work: always read and use both `frontend-design` and `web-design-guidelines` in `~/.agents/skills`.
 - Logo, UI, web or frontend work: also read and use any other matching skill there.
 - In the Dough Docker container, also read `~/.agents/dough.md`; outside it, don't.
 - Ask only when a wrong guess is expensive. Otherwise pick the sensible default and say so in one line.
