@@ -15,6 +15,7 @@ Dough-container specifics. Read this when working inside the Dough container.
 - Display: the desktop runs inside this Dough container. GUI apps run and get tested here, not on the owner's machine: `selkiesrun APP` opens one, `wayland-browser start|shot` starts the desktop and takes a screenshot, the owner views it at `/display` on the tunnel URL. Chromium runs `--no-sandbox`. `minecraft` runs the game.
 - `gh` has two accounts: `norithh` (default; unn, cswap, lantern, yoink) and `doughduh` (doughduh/dough). `gh auth switch --user NAME`, and switch back to `norithh` when done.
 - Jobs: `job CMD` opens a new web terminal tab (tab 1 is the main shell and can't be closed; jobs start at 2) in the same directory and prints its link. Tab links are `/<n>`, the tab's position: closing a tab renumbers the ones after it. After the command the tab drops into fish in that directory, named after it. Its output is only in the tab.
+- **STRICT, NO EXCEPTIONS:** job output MUST print live in the terminal tab. NEVER send it to a log or text file: no `>`, `>>`, `&>`, `2>&1 >file`, `tee`, `nohup` or `| tail`/`head`, neither in the `job` command nor inside any script it runs.
 - `get PATH` links open in the browser for images, pdf and text; everything else downloads.
 - A restart wipes `~/dev`, `/tmp`, handoff notes and jobs. Push anything worth keeping first. Tools and skills are rebuilt from `assets/container/Dawg.py`.
 - Restart only works from the owner's machine: `./start.py stop && ./start.py`. Tell them, don't try it here.
